@@ -1,0 +1,65 @@
+[
+  {
+    "name": "Address book",
+    "desc": "Created a simple Address Book Manager using Bash scripting",
+    "image": "addressBook",
+    "category": "projects",
+    "links": {
+      "view": "https://git.bajratechnologies.com/binaya_basnet/address-book",
+      "code": "https://git.bajratechnologies.com/binaya_basnet/address-book"
+    }
+  },
+  {
+    "name": "Figma Design to website",
+    "desc": "Used the concept of html and css for the provided figma design(task 17)",
+    "image": "figma",
+    "category": "projects",
+    "links": {
+      "view": "http://figma-design-020c6f.pages.bajratechnologies.com/",
+      "code": "https://git.bajratechnologies.com/j-25-06/j-25-06-qa/binaya-basnet/figma-design"
+    }
+  },
+  {
+    "name": "Portfolio Website",
+    "desc": "Used HTML, CSS, JS to show the projects done in Bajra",
+    "image": "portfolio",
+    "category": "projects",
+    "links": {
+      "view": "https://j-25-06.pages.bajratechnologies.com/j-25-06-qa/binaya-basnet/project-showcase-binaya/",
+      "code": "https://git.bajratechnologies.com/j-25-06/j-25-06-qa/binaya-basnet/project-showcase-binaya"
+    }
+  },
+  {
+    "name": "Space Invador",
+    "desc": "Used js, HTML(canvas), CSS to create interactive game",
+    "image": "spaceInvador",
+    "category": "projects",
+    "links": {
+      "view": "https://space-invador-c76b39.pages.bajratechnologies.com/",
+      "code": "https://git.bajratechnologies.com/j-25-06/j-25-06-qa/binaya-basnet/space-invador"
+    }
+  },
+  {
+    "name": "JS Assignment",
+    "desc": "JavaScript assignment documented",
+    "image": "drive",
+    "category": "assignment",
+    "links": {
+      "view": "https://docs.google.com/document/d/1DIM8ggWwf62r_XNz5zSieIMBpkatDmtaDWRruy63YKg/edit?usp=drive_link",
+      "code":"https://docs.google.com/document/d/1DIM8ggWwf62r_XNz5zSieIMBpkatDmtaDWRruy63YKg/edit?usp=drive_link"
+    }
+  },
+  {
+    "name": "QA Assignment",
+    "desc": "Explored and Documented various kind of topics related to QA",
+    "image": "drive",
+    "category": "assignment",
+    "links": {
+      "view": "https://drive.google.com/drive/u/6/folders/1J0BflPOnVVb3hFjL_2L2cDmrDTA_g11p",
+      "code": "https://drive.google.com/drive/u/6/folders/1J0BflPOnVVb3hFjL_2L2cDmrDTA_g11p"
+    }
+  }
+  
+
+  
+]
